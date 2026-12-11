@@ -1,0 +1,101 @@
+family_id,brand,name_a,name_b,name_jaccard,same_nova,proxy_related
+331462,"Barilla, Mulino Bianco",Spicchi di Sole,Spicchi di sole,1.0,True,True
+302204,U,Tarte Légumes et Chèvre,Tarte Légumes et Chèvre,1.0,True,True
+88075,Foodtown,Neapolitan Ice Cream,Neapolitan Ice Cream,1.0,True,True
+487817,Fleury Michon,Box Maxi Cheesy (beef & cheese),BOX MAXI CHEESY (chicken & cheese),0.6666666666666666,True,True
+375557,Battaglio,Avocado Hass,Avocado hass,1.0,True,True
+322549,TRIBE,Lemon Drizzle Protein Flapjack,Lemon Drizzle Protein Flapjack,1.0,True,True
+54034,Hamburger Helper,Cheeseburger macaroni,"Hamburger Helper, Cheeseburger Macaroni",0.5,True,True
+37035,Love Grown Foods  Llc,Super Oats Packets,Super Oats Packets,1.0,False,True
+281679,Gutes Land,Speisequark Magerstufe Gutes Land,Speisequark Magerstufe,0.5,True,True
+208699,"Cornetto, Miko",Cornetto Cookie,Cornetto Cookie & Chocolate,0.6666666666666666,True,True
+178600,TENDREPRÉ,Emmental français râpé,Emmental français râpé,1.0,True,True
+35268,Gordon Food Service  Inc.,Tail-On Tiger Shrimp,Tail-On Tiger Shrimp,1.0,True,True
+184447,Jyco,Huile de tournesol,Huile de Tournesol,1.0,True,True
+387414,Saint Eloi,Epinards Hachés,Epinards hachés - 4/4,0.6666666666666666,True,True
+39214,New York,Salad Kickers,Salad Kickers,1.0,False,True
+308524,Carrefour,Aceituna manzanilla anchoa sal -35% s/pote,Aceituna manzanilla anchoa sal -35% s/pote,1.0,True,True
+340945,Seara,Biscoitos Espelta & Azeite,Biscoitos espelta & azeite,1.0,True,True
+180606,Vahiné,Levure du boulanger BIO,Levure du boulanger,0.75,True,True
+301023,U,Légumes Garniture recette 4 légumes - Boîte 510g,Légumes Garniture recette 4 légumes - Boîte 510g,1.0,True,True
+214788,Carrefour,Carrefour Wok Hong Kong avec Poivron Rouge,Carrefour Wok Hong Kong avec Poivron Rouge,1.0,True,True
+237500,Panzani,Gansettes,Gansettes,1.0,True,True
+284164,Pedelhez,Saucisse catalane,Saucisse catalane,1.0,True,True
+18977,Kid Vids Educational Entertainment,Orange Slices,Pineapple Slices,0.3333333333333333,False,False
+375130,Happy Farms,Low-Moisture Part-Skim Mozzarella Cheese,LOW-MOISTURE PART-SKIM MOZZARELLA cheese,1.0,True,True
+161581,Ermitage,Fromage pour tartiflette,Fromage pour tartiflette,1.0,True,True
+301015,U,Petits pois extra fins - Boîte de 560g net égoutté,Petits pois extra-fins - Boîte de 280g net égoutté,0.8,True,True
+253159,"DmBio, Dm",Feine bitter Schokolade,Feine Bitter Schokolade,1.0,True,True
+57323,Meijer,Extra Virgin Olive Oil,Extra Virgin Olive Oil,1.0,True,True
+156345,"Lökki, Lökki Kombucha",Kombucha Gingembre-Tulsi,Kombucha Gingembre-Tulsi,1.0,True,True
+68616,Кенар,Снежанка,Снежанка,0.0,True,True
+213337,Reber,Mozart kugeln,Mozart Kugeln,1.0,True,True
+52973,Market Pantry,1% lowfat milk,1% lowfat milk,1.0,False,True
+285833,"Migros, V-Love",Plant based burger,Plant-Based Burger,1.0,True,True
+127570,Muller,Lowfat yogurt,Lowfat yogurt,1.0,True,True
+11741,Eating Right,Fruit & grain cereal bar,Fruit & Grain Cereal Bar,1.0,True,True
+169621,"U, U Saveurs",Mélange forestier - Pot 40g,Mélange forestier - pot 30g,0.6,True,True
+445361,Dulano,Kochschinken,Kochschinken,1.0,True,True
+276871,"DE-VAU-GE, Granola, Penny",Nougat bits,Nougat Bits,1.0,True,True
+183207,Mamie Bio,Pate à tartiner chocolat noisette équitable bio,Pate à tartiner chocolat noisette crunchy équitable bio,0.875,True,True
+132406,Valor,Chocolate con leche almendras,Chocolate con leche almendras,1.0,True,True
+21487,Ibakefoods,Crispy all butter cookies,Crispy all butter cookies,1.0,True,True
+94051,Essential Everyday,Pork & Beans,Original Baked Beans,0.25,True,False
+197487,Kühne,Classic sauerkraut,Classic Sauerkraut,1.0,False,True
+268215,Milka,Milka MMMAX,MMMAX,0.5,True,True
+127458,Lowes Foods,Nonfat yogurt,Light blueberry nonfat yogurt,0.5,True,True
+343402,Carrefour,Croissants 5 pc,8 croissants,0.25,True,False
+288407,Wiener Bezirksimkerei,Blütenhonig Wien 7. Bezirk Der Neubauer 480g von,Blütenhonig Wien 7. Bezirk Der Neubauer 220g von,0.7777777777777778,True,True
+78615,Terra Chips,Original Vegetable Chips,Original Vegetable Chips,1.0,True,True
+187199,Driscoll's,Blueberries,Blueberries,1.0,True,True
+50992,Maud Borup,Chocolate Flower,Chocolate Flower,1.0,True,True
+210473,Maître CoQ,Aiguillettes de poulet thym citron,Aiguillettes de poulet thym citron,1.0,True,True
+104256,Doritos,"Spicy Sweet Chili Flavored Tortilla Chips, Spicy Sweet Chili",Flavored Tortilla Chips,0.5,False,True
+252117,Odenwald,Apfelmus,Apfelmus,1.0,False,True
+288412,Wiener Bezirksimkerei,Blütenhonig Wien 3. Bezirk Der Landstrasser 220g von,Blütenhonig Wien 3. Bezirk Der Landstrasser 960g von,0.7777777777777778,True,True
+169636,"Delikato, Hamker",Tomatenketchup Hot Chili,Tomatenketchup,0.3333333333333333,False,True
+203128,"dmBio, dm",Mandelmus Braun,Mandelmus braun,1.0,True,True
+145119,TESCO,GREEK STYLE YOGURT,Greek style yogurt,1.0,True,True
+296988,"Milbona, Lidl",Grana Padano,Grana Padano,1.0,True,True
+387114,Kirkland Signature,Organic Blueberries,ORGANIC BLUEBERRIES,1.0,True,True
+144816,compliments,GARLIC HUMMUS,Hummus,0.5,False,True
+148878,Fleury Michon,Blanc de Poulet - Doré au Four,Blanc de Poulet - Doré au Four,1.0,True,True
+14510,Lake Champlain Chocolates,"Lake champlain chocolates, organic dark chocolate","Lake champlain chocolates, dark chocolate",0.8333333333333334,False,True
+17733,Premier Protein,High protein bar,High protein bar,1.0,True,True
+80355,Food Should Taste Good,Multigrain tortilla chips,Multigrain Tortilla Chips,1.0,True,True
+148565,"Savencia, Tartare",Tartare Ail & Fines herbes,Tartare Ail & Fines herbes,1.0,True,True
+62111,Great Value,100% apple juice,Tomato juice,0.25,False,False
+149313,Foodspring,Protein bar,Protein bar,1.0,True,True
+150323,"Vico, Intersnack",La Classique nature,La classique nature,1.0,True,True
+199446,Lotus,The original Speculoos,The Original Speculoos,1.0,True,True
+20584,"Market Pantry,  Target Stores",Light juice,"Market pantry, 100% orange juice",0.16666666666666666,False,False
+153147,Sabaton,Marrons glacés,16 Marrons glacés,0.6666666666666666,False,True
+189011,Auchan,Épinards en branches,Epinards en branches,1.0,False,True
+156923,Milka,Milka LU,Milka Lu,1.0,True,True
+160075,La belle-iloise,Cotriade de poissons,Cotriade de poissons,1.0,True,True
+162098,Lindt,Lindt Excellence 70% cacao,Lindt excellence 99% cacao,0.6,True,True
+122840,Powerade,Mountain Blast,Zero Mountain Blast,0.6666666666666666,True,True
+148836,Fleury Michon,Filet de Poulet - Rôti,Filet de poulet rôti,1.0,True,True
+226263,Van houten,Cacao en poudre non sucré,L’original - Cacao en poudre non sucré,0.8333333333333334,True,True
+126858,Tillamook,Lowfat yogurt,Lowfat yogurt,1.0,True,True
+30256,"Pro Bar, Probar Llc",Protein bar,Protein bar,1.0,True,True
+15233,"Toft's,  Toft Dairy  Inc.",Ice cream,Ice cream,1.0,True,True
+20455,"Russell Stover,  Russell Stover Candies Inc.","Solid milk chocolate, milk chocolate","Russell stover, solid milk chocolate",0.6,True,True
+234656,"Bonduelle, Bonduelle restauration",Bonduelle Mais,Mais,0.5,True,True
+977,Freeway,Cola light,Cola,0.5,True,True
+149297,Foodspring,Shape shake 2.0,Shape Shake 2.0,1.0,True,True
+69295,Kellogg's,Frosties,Frosties,1.0,False,True
+100227,Packers,4/6 Oz H&G Flounder,8/10 Oz H&G Flounder,0.5,True,True
+69842,Sprite,Sprite,Sprite,1.0,False,True
+145323,Tesco,3 Houmous,Tesco Houmous,0.3333333333333333,True,False
+113006,Heinz,Heinz Tomato Ketchup,Heinz tomato ketchup,1.0,False,True
+210757,Coca-Cola,Coca-Cola light,Coca Cola Light,1.0,True,True
+139143,Kellogg's,KRAVE Milk Chocolate,KRAVE Chocolate Hazelnut,0.5,True,True
+153122,"DELPEYRAT, Delpeyrat Classic",Foie gras de canard entier,Foie gras de canard entier,1.0,True,True
+82733,Giant Eagle,"Organic applesauce, unsweetened","Applesauce, original",0.25,False,False
+103726,Rolo,Chewy Caramels In Milk Chocolate,"Rolo, Chewy Caramels In Milk Chocolate",0.8333333333333334,True,True
+10517,Market Pantry,"Strawberry ice cream, strawberry","Chocolate ice cream, chocolate",0.5,True,True
+85728,Terra Delyssa,Extra Virgin Olive Oil,Extra Virgin Olive Oil,1.0,True,True
+152127,Labeyrie,Saumon fumé bio,saumon fumé bio,1.0,True,True
+150675,Lorina,LIMONADE,Limonade Bio Lorina,0.3333333333333333,False,True
+12878,Dean's,Premium ice cream,Premium ice cream,1.0,True,True

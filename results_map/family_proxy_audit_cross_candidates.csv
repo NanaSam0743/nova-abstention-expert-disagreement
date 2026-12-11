@@ -1,0 +1,10 @@
+name_a,name_b,brand_a,brand_b,name_jaccard,same_brand
+Neapolitan Ice Cream,Ice cream,Foodtown,"Toft's,  Toft Dairy  Inc.",0.6666666666666666,False
+Extra Virgin Olive Oil,Extra Virgin Olive Oil,Meijer,Terra Delyssa,1.0,False
+Lowfat yogurt,Lowfat yogurt,Muller,Tillamook,1.0,False
+High protein bar,Protein bar,Premier Protein,Foodspring,0.6666666666666666,False
+High protein bar,Protein bar,Premier Protein,"Pro Bar, Probar Llc",0.6666666666666666,False
+Protein bar,Protein bar,Foodspring,"Pro Bar, Probar Llc",1.0,False
+Ice cream,"Strawberry ice cream, strawberry","Toft's,  Toft Dairy  Inc.",Market Pantry,0.6666666666666666,False
+Ice cream,Premium ice cream,"Toft's,  Toft Dairy  Inc.",Dean's,0.6666666666666666,True
+Cola light,Coca-Cola light,Freeway,Coca-Cola,0.6666666666666666,False

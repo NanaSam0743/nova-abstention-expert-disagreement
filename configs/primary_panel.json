@@ -1,0 +1,24 @@
+{
+ "primary_panel": [
+  "energy-kcal_100g",
+  "proteins_100g",
+  "carbohydrates_100g",
+  "sugars_100g",
+  "fat_100g",
+  "saturated-fat_100g",
+  "fiber_100g",
+  "salt_100g",
+  "sodium_100g"
+ ],
+ "completeness_pct": {
+  "energy-kcal_100g": 89.77,
+  "proteins_100g": 89.65,
+  "carbohydrates_100g": 89.63,
+  "sugars_100g": 87.54,
+  "fat_100g": 89.74,
+  "saturated-fat_100g": 85.07,
+  "fiber_100g": 68.29,
+  "salt_100g": 87.59,
+  "sodium_100g": 87.59
+ }
+}

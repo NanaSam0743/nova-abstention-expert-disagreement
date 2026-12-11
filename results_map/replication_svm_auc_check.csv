@@ -1,0 +1,3 @@
+method,macro_auc_mean,macro_auc_sd,published_table3
+SVC decision_function (replication default),0.9370,,0.960
+SVC probability=True predict_proba (Platt; random_state=repeat seed),0.9582,0.0095,0.960

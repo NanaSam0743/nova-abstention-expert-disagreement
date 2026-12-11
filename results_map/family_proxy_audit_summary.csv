@@ -1,0 +1,5 @@
+check,pairs,flagged,rate
+same-family proxy related (Jaccard>=0.34 or containment),100,7,0.07
+same-family single NOVA group,100,19,0.19
+different-family same-brand pairs checked,33,1,0.030303030303030304
+"all cross-family pairs screened, name Jaccard>=0.6",4950,9,0.0018181818181818182

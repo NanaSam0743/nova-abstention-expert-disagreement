@@ -1,0 +1,5 @@
+quantity,value,numerator,denominator
+always_NOVA4_majority_agreement,0.85,102,120
+random_ranking_expected_disputed_AUC,0.5,,
+random_review_expected_disputed_capture,0.21666666666666667,26,120
+uncertainty_review_disputed_capture_seed42,0.7058823529411765,12,17

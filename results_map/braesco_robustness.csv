@@ -1,0 +1,16 @@
+analysis,method,n,rho_mean,rho_sd,auc_or_capture
+rho within all,temperature,120,0.8501591271525616,0.011613996514014908,
+rho within all,vector,120,0.8414232118874844,0.024479194151314894,
+rho within NOVA3 majority,temperature,18,0.260405916752666,0.08189446762944073,
+rho within NOVA3 majority,vector,18,0.18197454420364637,0.09441079519343938,
+rho within NOVA4 majority,temperature,102,0.7953871422355676,0.013785765004486267,
+rho within NOVA4 majority,vector,102,0.7758675948138233,0.034055703464282674,
+disputed threshold majority<0.5,temperature,8,0.8723958333333334,0.01117930000097974,0.75
+disputed threshold majority<0.5,vector,8,0.8932291666666666,0.019244817196990432,0.8333333333333334
+disputed threshold majority<0.6,temperature,17,0.9044355606320198,0.0034424407614743746,0.6862745098039217
+disputed threshold majority<0.6,vector,17,0.9105273177232057,0.016416912744984122,0.7450980392156863
+disputed threshold majority<0.7,temperature,29,0.9499810534293293,0.0065742143133373995,0.6781609195402298
+disputed threshold majority<0.7,vector,29,0.9516230895541241,0.009253481322416173,0.7126436781609194
+"partial rho controlling majority class (NOVA4 dummy), seed-mean uncertainty",temperature,120,0.7945471167385869,,
+"partial rho controlling majority share, seed-mean uncertainty",temperature,120,0.12086457287429604,,
+"partial rho controlling majority class and share, seed-mean uncertainty",temperature,120,0.10066425361942678,,

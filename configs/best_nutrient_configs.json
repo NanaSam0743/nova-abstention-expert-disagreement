@@ -1,0 +1,35 @@
+{
+ "hgb": {
+  "max_iter": 600,
+  "lr": 0.04,
+  "leaves": 31,
+  "class_weight": null
+ },
+ "rf": {
+  "n": 300,
+  "msl": 2
+ },
+ "et": {
+  "n": 300,
+  "msl": 1,
+  "class_weight": null
+ },
+ "lgbm": {
+  "n": 600,
+  "lr": 0.04,
+  "leaves": 127,
+  "msl": 20
+ },
+ "xgb": {
+  "n": 600,
+  "lr": 0.04,
+  "depth": 8,
+  "l2": 5.0
+ },
+ "cat": {
+  "n": 600,
+  "lr": 0.04,
+  "depth": 6,
+  "class_weight": null
+ }
+}
